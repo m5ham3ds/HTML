@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الصفحة الرئيسية | [MOHAMED]</title>
+    <meta name="description" content="مطور ويب ومصمم واجهات مستخدم محترف. متخصص في إنشاء تطبيقات ويب حديثة وتجارب مستخدم استثنائية.">
+    <meta name="keywords" content="مطور ويب, مصمم واجهات, برمجة, تطوير مواقع, UI/UX">
+    <meta name="author" content="[MOHAMED]">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="الصفحة الرئيسية | [MOHAMED]">
+    <meta property="og:description" content="مطور ويب ومصمم واجهات مستخدم محترف">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourwebsite.com">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/icons/favicon.ico">
+    <link rel="apple-touch-icon" href="images/icons/apple-touch-icon.png">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/colors.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- شريط التحميل -->
+    <div class="loading-bar" id="loadingBar"></div>
+
+    <!-- زر العودة للأعلى -->
+    <button class="scroll-to-top" id="scrollToTop" aria-label="العودة إلى الأعلى">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- الرأس المحسن -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo" aria-label="الصفحة الرئيسية">
+                <span class="logo-text">موقعي</span>
+                <span class="logo-dot"></span>
+            </a>
+            
+            <!-- شريط التقدم -->
+            <div class="nav-progress"></div>
+            
+            <!-- القائمة المحسنة -->
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link active">
+                            <i class="fas fa-home"></i>
+                            <span data-i18n="home">الرئيسية</span>
+                            <span class="nav-indicator"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">
+                            <i class="fas fa-user"></i>
+                            <span data-i18n="about">من أنا</span>
+                            <span class="nav-indicator"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="skills.html" class="nav-link">
+                            <i class="fas fa-code"></i>
+                            <span data-i18n="skills">مهاراتي</span>
+                            <span class="nav-indicator"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="projects.html" class="nav-link">
+                            <i class="fas fa-project-diagram"></i>
+                            <span data-i18n="projects">مشاريعي</span>
+                            <span class="nav-indicator"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="blog.html" class="nav-link">
+                            <i class="fas fa-blog"></i>
+                            <span data-i18n="blog">المدونة</span>
+                            <span class="nav-indicator"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">
+                            <i class="fas fa-envelope"></i>
+                            <span data-i18n="contact">اتصل بي</span>
+                            <span class="nav-indicator"></span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع الداكن">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="language-switcher">
+                    <button class="lang-btn" id="langToggle" aria-label="تبديل اللغة">
+                        <span class="lang-flag">🇸🇦</span>
+                        <span class="lang-text" data-i18n="lang">العربية</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="lang-dropdown">
+                        <button class="lang-option" data-lang="ar" aria-label="اللغة العربية">
+                            <span class="lang-flag">🇸🇦</span>
+                            <span>العربية</span>
+                        </button>
+                        <button class="lang-option" data-lang="en" aria-label="English Language">
+                            <span class="lang-flag">🇺🇸</span>
+                            <span>English</span>
+                        </button>
+                    </div>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenu" aria-label="قائمة الجوال">
+                    <div class="menu-bar"></div>
+                    <div class="menu-bar"></div>
+                    <div class="menu-bar"></div>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- طبقة التعتيم للقائمة المتنقلة -->
+    <div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
+
+    <!-- قسم الهيرو -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="hero-particles" id="heroParticles"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <div class="hero-badge fade-in-up">
+                    <span data-i18n="welcome">مرحباً بك في موقعي</span>
+                </div>
+                <h1 class="hero-title fade-in-up">
+                    <span class="title-line" data-i18n="im">أنا</span>
+                    <span class="title-name animated-text">[MOHAMED]</span>
+                </h1>
+                <div class="hero-typing fade-in-up">
+                    <span class="typed-text" id="typedText"></span>
+                    <span class="cursor">|</span>
+                </div>
+                <p class="hero-description fade-in-up" data-i18n="heroDesc">مطور ويب ومصمم واجهات مستخدم شغوف بتحويل الأفكار إلى واقع رقمي مذهل</p>
+                <div class="hero-actions fade-in-up">
+                    <a href="about.html" class="btn btn-primary">
+                        <span data-i18n="aboutMe">تعرف عليّ أكثر</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                    <a href="projects.html" class="btn btn-secondary">
+                        <span data-i18n="viewProjects">شاهد مشاريعي</span>
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </div>
+                <div class="hero-scroll fade-in-up">
+                    <span data-i18n="scroll">قم بالتمرير</span>
+                    <div class="scroll-indicator">
+                        <div class="scroll-arrow"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-avatar fade-in-up">
+                    <img src="images/avatar.jpg" alt="صورة شخصية [MOHAMED]" loading="lazy">
+                    <div class="avatar-frame"></div>
+                    <div class="avatar-dots">
+                        <div class="dot dot-1"></div>
+                        <div class="dot dot-2"></div>
+                        <div class="dot dot-3"></div>
+                    </div>
+                </div>
+                <div class="hero-shapes">
+                    <div class="shape shape-1"></div>
+                    <div class="shape shape-2"></div>
+                    <div class="shape shape-3"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم من أنا -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="about">من أنا</h2>
+                <p data-i18n="aboutSubtitle">تعرف على رحلتي وخبراتي في عالم التكنولوجيا</p>
+            </div>
+            <div class="about-content">
+                <div class="about-img slide-in-left">
+                    <img src="images/about.jpg" alt="صورة شخصية [MOHAMED]" loading="lazy">
+                    <div class="about-badge">
+                        <span data-i18n="experience">5+ سنوات خبرة</span>
+                    </div>
+                </div>
+                <div class="about-text slide-in-right">
+                    <h3 data-i18n="greeting">مرحباً، أنا [MOHAMED]</h3>
+                    <p data-i18n="aboutDesc1">أنا مطور ويب متخصص في إنشاء تطبيقات ويب حديثة وتفاعلية. لدي شغف كبير بتحويل الأفكار إلى واقع رقمي ملموس باستخدام أحدث التقنيات وأفضل الممارسات.</p>
+                    <p data-i18n="aboutDesc2">أعمل في مجال تطوير الويب منذ أكثر من 5 سنوات، وخلال هذه الفترة قمت بتنفيذ العديد من المشاريع الناجحة للعملاء من مختلف القطاعات.</p>
+                    <div class="about-features">
+                        <div class="feature fade-in-up">
+                            <i class="fas fa-rocket"></i>
+                            <span data-i18n="fastDelivery">تسليم سريع</span>
+                        </div>
+                        <div class="feature fade-in-up">
+                            <i class="fas fa-medal"></i>
+                            <span data-i18n="quality">جودة عالية</span>
+                        </div>
+                        <div class="feature fade-in-up">
+                            <i class="fas fa-headset"></i>
+                            <span data-i18n="support">دعم فني</span>
+                        </div>
+                    </div>
+                    <div class="about-actions fade-in-up">
+                        <a href="contact.html" class="btn btn-primary" data-i18n="contactMe">تواصل معي</a>
+                        <a href="projects.html" class="btn btn-outline" data-i18n="viewWork">شاهد أعمالي</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم المهارات -->
+    <section class="skills-preview" id="skills">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="skills">مهاراتي</h2>
+                <p data-i18n="skillsSubtitle">مجموعة المهارات والتقنيات التي أتقنها</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category fade-in-up">
+                    <div class="skill-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 data-i18n="frontend">تطوير الواجهة الأمامية</h3>
+                    <p data-i18n="frontendDesc">بناء واجهات مستخدم تفاعلية وجذابة باستخدام أحدث التقنيات</p>
+                    <ul class="skill-list">
+                        <li>HTML5 & CSS3</li>
+                        <li>JavaScript ES6+</li>
+                        <li>React.js</li>
+                        <li>Vue.js</li>
+                        <li>TypeScript</li>
+                        <li>SASS/SCSS</li>
+                    </ul>
+                </div>
+                
+                <div class="skill-category fade-in-up">
+                    <div class="skill-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3 data-i18n="backend">تطوير الواجهة الخلفية</h3>
+                    <p data-i18n="backendDesc">تطوير تطبيقات خادم قوية وآمنة وقابلة للتطوير</p>
+                    <ul class="skill-list">
+                        <li>Node.js & Express</li>
+                        <li>Python & Django</li>
+                        <li>PHP & Laravel</li>
+                        <li>MySQL & MongoDB</li>
+                        <li>RESTful APIs</li>
+                        <li>GraphQL</li>
+                    </ul>
+                </div>
+                
+                <div class="skill-category fade-in-up">
+                    <div class="skill-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3 data-i18n="design">التصميم</h3>
+                    <p data-i18n="designDesc">تصميم واجهات مستخدم بديهية وتجارب مستخدم متميزة</p>
+                    <ul class="skill-list">
+                        <li>UI/UX Design</li>
+                        <li>Figma & Adobe XD</li>
+                        <li>Prototyping</li>
+                        <li>Design Systems</li>
+                        <li>User Research</li>
+                        <li>Wireframing</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="view-all fade-in-up">
+                <a href="skills.html" class="btn btn-outline" data-i18n="viewAllSkills">عرض جميع المهارات</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم المشاريع -->
+    <section class="projects-preview" id="projects">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="featuredProjects">أبرز المشاريع</h2>
+                <p data-i18n="projectsSubtitle">مجموعة من أبرز المشاريع التي قمت بتنفيذها</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card fade-in-up">
+                    <div class="project-image">
+                        <img src="images/projects/project1.jpg" alt="متجر إلكتروني متكامل" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="عرض المشروع">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project-link" aria-label="الكود المصدري">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-i18n="project1Title">متجر إلكتروني متكامل</h3>
+                        <p data-i18n="project1Desc">منصة تجارة إلكترونية شاملة مع نظام دفع وإدارة مخزون</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Stripe</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card fade-in-up">
+                    <div class="project-image">
+                        <img src="images/projects/project2.jpg" alt="تطبيق إدارة المهام" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="عرض المشروع">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project-link" aria-label="الكود المصدري">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-i18n="project2Title">منصة إدارة المهام</h3>
+                        <p data-i18n="project2Desc">تطبيق ويب متقدم لإدارة المهام الشخصية والفريقية</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">PWA</span>
+                            <span class="tech-tag">Real-time</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card fade-in-up">
+                    <div class="project-image">
+                        <img src="images/projects/project3.jpg" alt="منصة تعليمية" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="عرض المشروع">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project-link" aria-label="الكود المصدري">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-i18n="project3Title">منصة التعليم الإلكتروني</h3>
+                        <p data-i18n="project3Desc">نظام تعليمي متكامل عبر الإنترنت مع إدارة المحتوى</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Laravel</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">WebRTC</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="view-all fade-in-up">
+                <a href="projects.html" class="btn btn-outline" data-i18n="viewAllProjects">عرض جميع المشاريع</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الإحصائيات -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item fade-in-up">
+                    <div class="stat-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h3 class="counter" data-target="24">0</h3>
+                    <p data-i18n="completedProjects">مشروع مكتمل</p>
+                </div>
+                <div class="stat-item fade-in-up">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="counter" data-target="18">0</h3>
+                    <p data-i18n="satisfiedClients">عميل راضٍ</p>
+                </div>
+                <div class="stat-item fade-in-up">
+                    <div class="stat-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3 class="counter" data-target="5">0</h3>
+                    <p data-i18n="yearsExperience">سنوات خبرة</p>
+                </div>
+                <div class="stat-item fade-in-up">
+                    <div class="stat-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="counter" data-target="1200">0</h3>
+                    <p data-i18n="workingHours">ساعة عمل</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم المدونة -->
+    <section class="blog-preview" id="blog">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="latestArticles">أحدث المقالات</h2>
+                <p data-i18n="blogSubtitle">آخر المستجدات في عالم التكنولوجيا وتطوير الويب</p>
+            </div>
+            <div class="blog-grid">
+                <article class="blog-card fade-in-up">
+                    <div class="blog-image">
+                        <img src="images/blog/post1.jpg" alt="أفضل أدوات التطوير" loading="lazy">
+                        <div class="blog-date">
+                            <span data-i18n="nov">نوف</span>
+                            <span>15</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category" data-i18n="webDev">تطوير الويب</span>
+                            <span class="blog-read-time" data-i18n="5min">5 دقائق</span>
+                        </div>
+                        <h3><a href="blog-single.html" data-i18n="blog1Title">أفضل أدوات التطوير في 2023</a></h3>
+                        <p data-i18n="blog1Desc">اكتشف أحدث الأدوات والتقنيات التي تعزز إنتاجيتك كمطور ويب...</p>
+                        <a href="blog-single.html" class="read-more" data-i18n="readMore">قراءة المزيد <i class="fas fa-arrow-left"></i></a>
+                    </div>
+                </article>
+
+                <article class="blog-card fade-in-up">
+                    <div class="blog-image">
+                        <img src="images/blog/post2.jpg" alt="أساسيات React" loading="lazy">
+                        <div class="blog-date">
+                            <span data-i18n="nov">نوف</span>
+                            <span>8</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category" data-i18n="react">React</span>
+                            <span class="blog-read-time" data-i18n="8min">8 دقائق</span>
+                        </div>
+                        <h3><a href="blog-single.html" data-i18n="blog2Title">دليل شامل لـ Hooks في React</a></h3>
+                        <p data-i18n="blog2Desc">تعلم كيفية استخدام Hooks لتحسين كود React الخاص بك...</p>
+                        <a href="blog-single.html" class="read-more" data-i18n="readMore">قراءة المزيد <i class="fas fa-arrow-left"></i></a>
+                    </div>
+                </article>
+
+                <article class="blog-card fade-in-up">
+                    <div class="blog-image">
+                        <img src="images/blog/post3.jpg" alt="أمن التطبيقات" loading="lazy">
+                        <div class="blog-date">
+                            <span data-i18n="nov">نوف</span>
+                            <span>1</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category" data-i18n="security">الأمن السيبراني</span>
+                            <span class="blog-read-time" data-i18n="6min">6 دقائق</span>
+                        </div>
+                        <h3><a href="blog-single.html" data-i18n="blog3Title">أفضل ممارسات أمان التطبيقات</a></h3>
+                        <p data-i18n="blog3Desc">تعلم كيفية حماية تطبيقاتك من الهجمات الإلكترونية...</p>
+                        <a href="blog-single.html" class="read-more" data-i18n="readMore">قراءة المزيد <i class="fas fa-arrow-left"></i></a>
+                    </div>
+                </article>
+            </div>
+            <div class="view-all fade-in-up">
+                <a href="blog.html" class="btn btn-outline" data-i18n="viewAllArticles">عرض جميع المقالات</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الاتصال -->
+    <section class="contact-cta" id="contact">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="fade-in-up" data-i18n="readyProject">مستعد لبدء مشروعك القادم؟</h2>
+                <p class="fade-in-up" data-i18n="ctaDesc">لنتحدث عن فكرتك ونعمل معاً على تحويلها إلى واقع ملموس</p>
+                <div class="cta-actions fade-in-up">
+                    <a href="contact.html" class="btn btn-primary" data-i18n="startProject">ابدأ مشروعك</a>
+                    <a href="about.html" class="btn btn-secondary" data-i18n="learnMore">تعرف أكثر</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر المحسن -->
+    <footer class="footer">
+        <div class="footer-bg-shapes">
+            <div class="footer-shape footer-shape-1"></div>
+            <div class="footer-shape footer-shape-2"></div>
+            <div class="footer-shape footer-shape-3"></div>
+        </div>
+        
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <div class="footer-col">
+                        <div class="footer-logo">
+                            <a href="index.html" class="logo">
+                                <span class="logo-text">موقعي</span>
+                                <span class="logo-dot"></span>
+                            </a>
+                        </div>
+                        <p class="footer-desc" data-i18n="footerDesc">هذا الموقع هو البوابة الرقمية التي تعرض مهاراتي وخبراتي ومشاريعي في مجال تطوير الويب والتصميم.</p>
+                        <div class="social-links-footer">
+                            <a href="#" class="social-link-footer" aria-label="Facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="social-link-footer" aria-label="Twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="social-link-footer" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="social-link-footer" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="#" class="social-link-footer" aria-label="Behance">
+                                <i class="fab fa-behance"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h3 data-i18n="quickLinks">روابط سريعة</h3>
+                        <ul class="footer-links">
+                            <li><a href="index.html" data-i18n="home">الرئيسية</a></li>
+                            <li><a href="about.html" data-i18n="about">من أنا</a></li>
+                            <li><a href="skills.html" data-i18n="skills">مهاراتي</a></li>
+                            <li><a href="projects.html" data-i18n="projects">مشاريعي</a></li>
+                            <li><a href="blog.html" data-i18n="blog">المدونة</a></li>
+                            <li><a href="contact.html" data-i18n="contact">اتصل بي</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h3 data-i18n="services">خدماتي</h3>
+                        <ul class="footer-links">
+                            <li><a href="#" data-i18n="webDevService">تطوير الويب</a></li>
+                            <li><a href="#" data-i18n="uiuxService">تصميم UI/UX</a></li>
+                            <li><a href="#" data-i18n="mobileAppService">تطبيقات الجوال</a></li>
+                            <li><a href="#" data-i18n="consultationService">استشارات تقنية</a></li>
+                            <li><a href="#" data-i18n="ecommerceService">متاجر إلكترونية</a></li>
+                            <li><a href="#" data-i18n="maintenanceService">صيانة المواقع</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h3 data-i18n="contactInfo">معلومات الاتصال</h3>
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <span>example@example.com</span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <span>+1234567890</span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span data-i18n="location">المدينة، الدولة</span>
+                            </div>
+                        </div>
+                        <div class="newsletter">
+                            <h4 data-i18n="newsletter">النشرة البريدية</h4>
+                            <p data-i18n="newsletterDesc">اشترك للحصول على آخر التحديثات</p>
+                            <form class="newsletter-form">
+                                <input type="email" placeholder="بريدك الإلكتروني" required aria-label="البريد الإلكتروني">
+                                <button type="submit" data-i18n="subscribe">اشتراك</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom">
+                    <div class="copyright">
+                        <p data-i18n="copyright">جميع الحقوق محفوظة &copy; 2023 | تم التصميم والتطوير بواسطة [MOHAMED]</p>
+                    </div>
+                    <div class="footer-links-bottom">
+                        <a href="#" data-i18n="privacy">سياسة الخصوصية</a>
+                        <a href="#" data-i18n="terms">الشروط والأحكام</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/lang.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/typing-effect.js"></script>
+    <script src="js/particles.js"></script>
+    <script src="js/scroll-effects.js"></script>
+    <script src="js/counters.js"></script>
+    <script src="js/preloader.js"></script>
+</body>
+</html>

@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مشاريعي | [MOHAMED]</title>
+    <link rel="stylesheet" href="css/colors.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- شريط التحميل -->
+    <div class="loading-bar" id="loadingBar"></div>
+
+    <!-- زر العودة للأعلى -->
+    <button class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- الرأس -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">موقعي</span>
+                <span class="logo-dot"></span>
+            </a>
+            
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">الرئيسية</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">من أنا</a></li>
+                <li class="nav-item"><a href="skills.html" class="nav-link">مهاراتي</a></li>
+                <li class="nav-item"><a href="projects.html" class="nav-link active">مشاريعي</a></li>
+                <li class="nav-item"><a href="blog.html" class="nav-link">المدونة</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">اتصل بي</a></li>
+            </ul>
+            
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="language-switcher">
+                    <button class="lang-btn" id="langToggle">
+                        <span class="lang-flag">🇸🇦</span>
+                        <span class="lang-text">العربية</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="lang-dropdown">
+                        <button class="lang-option" data-lang="ar">
+                            <span class="lang-flag">🇸🇦</span>
+                            <span>العربية</span>
+                        </button>
+                        <button class="lang-option" data-lang="en">
+                            <span class="lang-flag">🇺🇸</span>
+                            <span>English</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="mobile-menu" id="mobileMenu">
+                    <div class="menu-bar"></div>
+                    <div class="menu-bar"></div>
+                    <div class="menu-bar"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- قسم الهيرو للصفحة الداخلية -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>مشاريعي</h1>
+            <p>مجموعة من أبرز المشاريع التي قمت بتنفيذها</p>
+        </div>
+    </section>
+
+    <!-- قسم التصفية -->
+    <section class="projects-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">الكل</button>
+                <button class="filter-btn" data-filter="web">تطوير الويب</button>
+                <button class="filter-btn" data-filter="mobile">تطبيقات الجوال</button>
+                <button class="filter-btn" data-filter="design">التصميم</button>
+                <button class="filter-btn" data-filter="ecommerce">التجارة الإلكترونية</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم عرض المشاريع -->
+    <section class="projects-showcase">
+        <div class="container">
+            <div class="projects-grid-detailed">
+                <!-- مشروع 1 -->
+                <div class="project-item-detailed" data-category="web ecommerce">
+                    <div class="project-image-detailed">
+                        <img src="images/projects/project1.jpg" alt="متجر إلكتروني">
+                        <div class="project-overlay-detailed">
+                            <div class="project-links-detailed">
+                                <a href="#" class="project-link-detailed">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    <span>عرض المشروع</span>
+                                </a>
+                                <a href="#" class="project-link-detailed">
+                                    <i class="fab fa-github"></i>
+                                    <span>الكود المصدري</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info-detailed">
+                        <h3>متجر إلكتروني متكامل</h3>
+                        <p>منصة تجارة إلكترونية شاملة مع نظام دفع إلكتروني، إدارة المخزون، وتجربة مستخدم محسنة.</p>
+                        <div class="project-tech-detailed">
+                            <span class="tech-tag-detailed">React</span>
+                            <span class="tech-tag-detailed">Node.js</span>
+                            <span class="tech-tag-detailed">MongoDB</span>
+                            <span class="tech-tag-detailed">Stripe</span>
+                        </div>
+                        <div class="project-features-detailed">
+                            <span><i class="fas fa-check"></i> نظام دفع آمن</span>
+                            <span><i class="fas fa-check"></i> لوحة تحكم متكاملة</span>
+                            <span><i class="fas fa-check"></i> تطبيق جوال</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- مشروع 2 -->
+                <div class="project-item-detailed" data-category="web">
+                    <div class="project-image-detailed">
+                        <img src="images/projects/project2.jpg" alt="تطبيق إدارة المهام">
+                        <div class="project-overlay-detailed">
+                            <div class="project-links-detailed">
+                                <a href="#" class="project-link-detailed">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    <span>عرض المشروع</span>
+                                </a>
+                                <a href="#" class="project-link-detailed">
+                                    <i class="fab fa-github"></i>
+                                    <span>الكود المصدري</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info-detailed">
+                        <h3>منصة إدارة المهام</h3>
+                        <p>تطبيق ويب متقدم لإدارة المهام الشخصية والفريقية مع ميزات التعاون في الوقت الفعلي.</p>
+                        <div class="project-tech-detailed">
+                            <span class="tech-tag-detailed">Vue.js</span>
+                            <span class="tech-tag-detailed">Firebase</span>
+                            <span class="tech-tag-detailed">CSS3</span>
+                            <span class="tech-tag-detailed">PWA</span>
+                        </div>
+                        <div class="project-features-detailed">
+                            <span><i class="fas fa-check"></i> تعاون في الوقت الفعلي</span>
+                            <span><i class="fas fa-check"></i> إشعارات فورية</span>
+                            <span><i class="fas fa-check"></i> تطبيق PWA</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- مشروع 3 -->
+                <div class="project-item-detailed" data-category="web mobile">
+                    <div class="project-image-detailed">
+                        <img src="images/projects/project3.jpg" alt="منصة تعليمية">
+                        <div class="project-overlay-detailed">
+                            <div class="project-links-detailed">
+                                <a href="#" class="project-link-detailed">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    <span>عرض المشروع</span>
+                                </a>
+                                <a href="#" class="project-link-detailed">
+                                    <i class="fab fa-github"></i>
+                                    <span>الكود المصدري</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info-detailed">
+                        <h3>منصة التعليم الإلكتروني</h3>
+                        <p>نظام تعليمي متكامل عبر الإنترنت مع إدارة المحتوى، الفصول الافتراضية، ونظام التقييم.</p>
+                        <div class="project-tech-detailed">
+                            <span class="tech-tag-detailed">Laravel</span>
+                            <span class="tech-tag-detailed">MySQL</span>
+                            <span class="tech-tag-detailed">JavaScript</span>
+                            <span class="tech-tag-detailed">WebRTC</span>
+                        </div>
+                        <div class="project-features-detailed">
+                            <span><i class="fas fa-check"></i> فصول افتراضية</span>
+                            <span><i class="fas fa-check"></i> نظام اختبارات</span>
+                            <span><i class="fas fa-check"></i> شهادات إلكترونية</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- مشروع 4 -->
+                <div class="project-item-detailed" data-category="design">
+                    <div class="project-image-detailed">
+                        <img src="images/projects/project4.jpg" alt="تصميم تطبيق جوال">
+                        <div class="project-overlay-detailed">
+                            <div class="project-links-detailed">
+                                <a href="#" class="project-link-detailed">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    <span>عرض التصميم</span>
+                                </a>
+                                <a href="#" class="project-link-detailed">
+                                    <i class="fab fa-figma"></i>
+                                    <span>ملف Figma</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info-detailed">
+                        <h3>تصميم تطبيق لياقة بدنية</h3>
+                        <p>تصميم كامل لتطبيق جوال متخصص في اللياقة البدنية وتتبع الأنشطة الرياضية.</p>
+                        <div class="project-tech-detailed">
+                            <span class="tech-tag-detailed">Figma</span>
+                            <span class="tech-tag-detailed">UI/UX</span>
+                            <span class="tech-tag-detailed">Prototyping</span>
+                        </div>
+                        <div class="project-features-detailed">
+                            <span><i class="fas fa-check"></i> تصميم متجاوب</span>
+                            <span><i class="fas fa-check"></i> نظام ألوان مخصص</span>
+                            <span><i class="fas fa-check"></i> نماذج تفاعلية</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- مشروع 5 -->
+                <div class="project-item-detailed" data-category="mobile">
+                    <div class="project-image-detailed">
+                        <img src="images/projects/project5.jpg" alt="تطبيق الطقس">
+                        <div class="project-overlay-detailed">
+                            <div class="project-links-detailed">
+                                <a href="#" class="project-link-detailed">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    <span>عرض المشروع</span>
+                                </a>
+                                <a href="#" class="project-link-detailed">
+                                    <i class="fab fa-github"></i>
+                                    <span>الكود المصدري</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info-detailed">
+                        <h3>تطبيق الطقس المتقدم</h3>
+                        <p>تطبيق جوال للطقس بميزات متقدمة مثل التنبؤات الدقيقة، الخرائط التفاعلية، والإشعارات.</p>
+                        <div class="project-tech-detailed">
+                            <span class="tech-tag-detailed">React Native</span>
+                            <span class="tech-tag-detailed">API Integration</span>
+                            <span class="tech-tag-detailed">Firebase</span>
+                        </div>
+                        <div class="project-features-detailed">
+                            <span><i class="fas fa-check"></i> خرائط تفاعلية</span>
+                            <span><i class="fas fa-check"></i> إشعارات تلقائية</span>
+                            <span><i class="fas fa-check"></i> واجهة مخصصة</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- مشروع 6 -->
+                <div class="project-item-detailed" data-category="web ecommerce">
+                    <div class="project-image-detailed">
+                        <img src="images/projects/project6.jpg" alt="منظمة غير ربحية">
+                        <div class="project-overlay-detailed">
+                            <div class="project-links-detailed">
+                                <a href="#" class="project-link-detailed">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    <span>عرض المشروع</span>
+                                </a>
+                                <a href="#" class="project-link-detailed">
+                                    <i class="fab fa-github"></i>
+                                    <span>الكود المصدري</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info-detailed">
+                        <h3>موقع منظمة غير ربحية</h3>
+                        <p>منصة شاملة لمنظمة غير ربحية مع نظام تبرعات، إدارة المتطوعين، وتقارير مالية.</p>
+                        <div class="project-tech-detailed">
+                            <span class="tech-tag-detailed">WordPress</span>
+                            <span class="tech-tag-detailed">PHP</span>
+                            <span class="tech-tag-detailed">MySQL</span>
+                            <span class="tech-tag-detailed">Payment Gateway</span>
+                        </div>
+                        <div class="project-features-detailed">
+                            <span><i class="fas fa-check"></i> نظام تبرعات آمن</span>
+                            <span><i class="fas fa-check"></i> إدارة المتطوعين</span>
+                            <span><i class="fas fa-check"></i> تقارير مفصلة</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <div class="footer-col">
+                        <div class="footer-logo">
+                            <a href="index.html" class="logo">
+                                <span class="logo-text">موقعي</span>
+                                <span class="logo-dot"></span>
+                            </a>
+                        </div>
+                        <p class="footer-desc">هذا الموقع هو البوابة الرقمية التي تعرض مهاراتي وخبراتي ومشاريعي في مجال تطوير الويب والتصميم.</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h3>روابط سريعة</h3>
+                        <ul class="footer-links">
+                            <li><a href="index.html">الرئيسية</a></li>
+                            <li><a href="about.html">من أنا</a></li>
+                            <li><a href="skills.html">مهاراتي</a></li>
+                            <li><a href="projects.html">مشاريعي</a></li>
+                            <li><a href="blog.html">المدونة</a></li>
+                            <li><a href="contact.html">اتصل بي</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h3>خدماتي</h3>
+                        <ul class="footer-links">
+                            <li><a href="#">تطوير الويب</a></li>
+                            <li><a href="#">تصميم UI/UX</a></li>
+                            <li><a href="#">تطبيقات الجوال</a></li>
+                            <li><a href="#">استشارات تقنية</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom">
+                    <div class="copyright">
+                        <p>جميع الحقوق محفوظة &copy; 2023 | تم التصميم والتطوير بواسطة [MOHAMED]</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/lang.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/projects-filter.js"></script>
+</body>
+</html>

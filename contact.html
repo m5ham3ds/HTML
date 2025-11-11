@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اتصل بي | [MOHAMED]</title>
+    <link rel="stylesheet" href="css/colors.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- شريط التحميل -->
+    <div class="loading-bar" id="loadingBar"></div>
+
+    <!-- زر العودة للأعلى -->
+    <button class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- الرأس -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">موقعي</span>
+                <span class="logo-dot"></span>
+            </a>
+            
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">الرئيسية</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">من أنا</a></li>
+                <li class="nav-item"><a href="skills.html" class="nav-link">مهاراتي</a></li>
+                <li class="nav-item"><a href="projects.html" class="nav-link">مشاريعي</a></li>
+                <li class="nav-item"><a href="blog.html" class="nav-link">المدونة</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link active">اتصل بي</a></li>
+            </ul>
+            
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="language-switcher">
+                    <button class="lang-btn" id="langToggle">
+                        <span class="lang-flag">🇸🇦</span>
+                        <span class="lang-text">العربية</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="lang-dropdown">
+                        <button class="lang-option" data-lang="ar">
+                            <span class="lang-flag">🇸🇦</span>
+                            <span>العربية</span>
+                        </button>
+                        <button class="lang-option" data-lang="en">
+                            <span class="lang-flag">🇺🇸</span>
+                            <span>English</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="mobile-menu" id="mobileMenu">
+                    <div class="menu-bar"></div>
+                    <div class="menu-bar"></div>
+                    <div class="menu-bar"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- قسم الهيرو للصفحة الداخلية -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>اتصل بي</h1>
+            <p>لنعمل معاً على مشروعك القادم</p>
+        </div>
+    </section>
+
+    <!-- قسم الاتصال التفصيلي -->
+    <section class="contact-detailed">
+        <div class="container">
+            <div class="contact-layout">
+                <div class="contact-info-detailed fade-in">
+                    <h2>لنتواصل</h2>
+                    <p>أنا دائماً متحمس للعمل على مشاريع جديدة ومثيرة للاهتمام. سواء كنت تريد بدء مشروع، لديك سؤال، أو فقط تريد التحية، لا تتردد في التواصل معي.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="method-info">
+                                <h3>البريد الإلكتروني</h3>
+                                <p>example@example.com</p>
+                                <span>سأرد خلال 24 ساعة</span>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="method-info">
+                                <h3>الهاتف</h3>
+                                <p>+1234567890</p>
+                                <span>من الإثنين إلى الجمعة، 9 صباحاً - 6 مساءً</span>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="method-info">
+                                <h3>الموقع</h3>
+                                <p>المدينة، الدولة</p>
+                                <span>أعمل عن بُعد مع عملاء حول العالم</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-contact">
+                        <h3>تابعني على</h3>
+                        <div class="social-links-large">
+                            <a href="#" class="social-link-large">
+                                <i class="fab fa-linkedin-in"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="#" class="social-link-large">
+                                <i class="fab fa-github"></i>
+                                <span>GitHub</span>
+                            </a>
+                            <a href="#" class="social-link-large">
+                                <i class="fab fa-twitter"></i>
+                                <span>Twitter</span>
+                            </a>
+                            <a href="#" class="social-link-large">
+                                <i class="fab fa-behance"></i>
+                                <span>Behance</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-detailed fade-in">
+                    <h2>أرسل رسالة</h2>
+                    <form id="contactFormDetailed" class="contact-form-detailed">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">الاسم الكامل *</label>
+                                <input type="text" id="name" name="name" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">البريد الإلكتروني *</label>
+                                <input type="email" id="email" name="email" class="form-control" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">الموضوع *</label>
+                            <input type="text" id="subject" name="subject" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="budget">ميزانية المشروع</label>
+                            <select id="budget" name="budget" class="form-control">
+                                <option value="">اختر الميزانية</option>
+                                <option value="500-1000">$500 - $1,000</option>
+                                <option value="1000-5000">$1,000 - $5,000</option>
+                                <option value="5000-10000">$5,000 - $10,000</option>
+                                <option value="10000+">$10,000+</option>
+                                <option value="discuss">أفضل المناقشة</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">نوع الخدمة المطلوبة</label>
+                            <select id="service" name="service" class="form-control">
+                                <option value="">اختر الخدمة</option>
+                                <option value="web-development">تطوير موقع ويب</option>
+                                <option value="web-design">تصميم موقع ويب</option>
+                                <option value="mobile-app">تطبيق جوال</option>
+                                <option value="ecommerce">متجر إلكتروني</option>
+                                <option value="consultation">استشارة تقنية</option>
+                                <option value="other">أخرى</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">الرسالة *</label>
+                            <textarea id="message" name="message" class="form-control" rows="6" required placeholder="أخبرني أكثر عن مشروعك..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-large">
+                            <i class="fas fa-paper-plane"></i>
+                            إرسال الرسالة
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الأسئلة الشائعة -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">أسئلة شائعة</h2>
+            <div class="faq-grid">
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <h3>كم تستغرق مدة تنفيذ المشروع؟</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>تعتمد المدة على تعقيد المشروع. المشاريع البسيطة قد تستغرق 1-2 أسبوع، بينما المشاريع المعقدة قد تحتاج 1-3 أشهر. سأزودك بتقدير زمني دقيق بعد مناقشة متطلبات مشروعك.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <h3>ما هي خطوات العمل معك؟</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>1. الاتصال والتشاور الأولي<br>2. تحليل المتطلبات والتخطيط<br>3. التصميم والتطوير<br>4. الاختبار والمراجعة<br>5. التسليم والدعم</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <h3>هل تقدم خدمات الصيانة؟</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>نعم، أقدم حزم صيانة شهرية تشمل التحديثات، الدعم الفني، وحل المشكلات. يمكننا مناقشة الخطة المناسبة لمشروعك.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <h3>هل يمكنني رؤية أمثلة على مشاريع سابقة؟</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>بالتأكيد! يمكنك زيارة صفحة <a href="projects.html">مشاريعي</a> لمشاهدة مجموعة من أعمالي السابقة مع تفاصيل كاملة عن كل مشروع.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <div class="footer-col">
+                        <div class="footer-logo">
+                            <a href="index.html" class="logo">
+                                <span class="logo-text">موقعي</span>
+                                <span class="logo-dot"></span>
+                            </a>
+                        </div>
+                        <p class="footer-desc">هذا الموقع هو البوابة الرقمية التي تعرض مهاراتي وخبراتي ومشاريعي في مجال تطوير الويب والتصميم.</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h3>روابط سريعة</h3>
+                        <ul class="footer-links">
+                            <li><a href="index.html">الرئيسية</a></li>
+                            <li><a href="about.html">من أنا</a></li>
+                            <li><a href="skills.html">مهاراتي</a></li>
+                            <li><a href="projects.html">مشاريعي</a></li>
+                            <li><a href="blog.html">المدونة</a></li>
+                            <li><a href="contact.html">اتصل بي</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h3>خدماتي</h3>
+                        <ul class="footer-links">
+                            <li><a href="#">تطوير الويب</a></li>
+                            <li><a href="#">تصميم UI/UX</a></li>
+                            <li><a href="#">تطبيقات الجوال</a></li>
+                            <li><a href="#">استشارات تقنية</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom">
+                    <div class="copyright">
+                        <p>جميع الحقوق محفوظة &copy; 2023 | تم التصميم والتطوير بواسطة [MOHAMED]</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/lang.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/contact-form.js"></script>
+</body>
+</html>

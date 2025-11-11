@@ -1,0 +1,52 @@
+portfolio-website/
+│
+├── index.html
+├── about.html
+├── skills.html
+├── projects.html
+├── blog.html
+├── contact.html
+├── blog-single.html
+│
+├── css/
+│   ├── colors.css
+│   ├── style.css
+│   ├── responsive.css
+│   └── components/
+│       ├── navigation.css
+│       ├── footer.css
+│       └── animations.css
+│
+├── js/
+│   ├── main.js
+│   ├── theme.js
+│   ├── lang.js
+│   ├── animations.js
+│   ├── contact-form.js
+│   ├── projects-filter.js
+│   ├── typing-effect.js
+│   ├── particles.js
+│   └── scroll-effects.js
+│
+├── images/
+│   ├── avatar.jpg
+│   ├── about.jpg
+│   ├── projects/
+│   │   ├── project1.jpg
+│   │   ├── project2.jpg
+│   │   ├── project3.jpg
+│   │   ├── project4.jpg
+│   │   ├── project5.jpg
+│   │   └── project6.jpg
+│   └── blog/
+│       ├── post1.jpg
+│       ├── post2.jpg
+│       ├── post3.jpg
+│       ├── post4.jpg
+│       ├── post-small1.jpg
+│       ├── post-small2.jpg
+│       └── post-small3.jpg
+│
+└── assets/
+    ├── fonts/
+    └── icons/

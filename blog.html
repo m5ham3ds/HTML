@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المدونة | [MOHAMED]</title>
+    <link rel="stylesheet" href="css/colors.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- شريط التحميل -->
+    <div class="loading-bar" id="loadingBar"></div>
+
+    <!-- زر العودة للأعلى -->
+    <button class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- الرأس -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">موقعي</span>
+                <span class="logo-dot"></span>
+            </a>
+            
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">الرئيسية</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">من أنا</a></li>
+                <li class="nav-item"><a href="skills.html" class="nav-link">مهاراتي</a></li>
+                <li class="nav-item"><a href="projects.html" class="nav-link">مشاريعي</a></li>
+                <li class="nav-item"><a href="blog.html" class="nav-link active">المدونة</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">اتصل بي</a></li>
+            </ul>
+            
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="language-switcher">
+                    <button class="lang-btn" id="langToggle">
+                        <span class="lang-flag">🇸🇦</span>
+                        <span class="lang-text">العربية</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="lang-dropdown">
+                        <button class="lang-option" data-lang="ar">
+                            <span class="lang-flag">🇸🇦</span>
+                            <span>العربية</span>
+                        </button>
+                        <button class="lang-option" data-lang="en">
+                            <span class="lang-flag">🇺🇸</span>
+                            <span>English</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="mobile-menu" id="mobileMenu">
+                    <div class="menu-bar"></div>
+                    <div class="menu-bar"></div>
+                    <div class="menu-bar"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- قسم الهيرو للصفحة الداخلية -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>المدونة</h1>
+            <p>مقالات وتحديثات حول التكنولوجيا وتطوير الويب</p>
+        </div>
+    </section>
+
+    <!-- محتوى المدونة -->
+    <section class="blog-content">
+        <div class="container">
+            <div class="blog-layout">
+                <div class="blog-posts">
+                    <!-- مقال 1 -->
+                    <article class="blog-post-detailed fade-in">
+                        <div class="post-image-detailed">
+                            <img src="images/blog/post1.jpg" alt="أفضل أدوات التطوير">
+                            <div class="post-date-detailed">
+                                <span class="post-day">15</span>
+                                <span class="post-month">نوفمبر</span>
+                            </div>
+                        </div>
+                        <div class="post-content-detailed">
+                            <div class="post-meta-detailed">
+                                <span class="post-category-detailed"><i class="far fa-folder"></i> تطوير الويب</span>
+                                <span class="post-read-time-detailed"><i class="far fa-clock"></i> 5 دقائق قراءة</span>
+                                <span class="post-comments-detailed"><i class="far fa-comments"></i> 12 تعليق</span>
+                            </div>
+                            <h2><a href="blog-single.html">أفضل أدوات التطوير التي يجب على كل مبرمج معرفتها في 2023</a></h2>
+                            <p>في هذا المقال، سأشارك معكم قائمة بأهم الأدوات والتقنيات التي غيرت طريقة عملي كمطور ويب. من إدارة الحزم إلى أدوات التصحيح، اكتشف كيف يمكن لهذه الأدوات أن تعزز إنتاجيتك وتجعل عملية التطوير أكثر سلاسة.</p>
+                            <div class="post-footer-detailed">
+                                <a href="blog-single.html" class="read-more-detailed">قراءة المزيد <i class="fas fa-arrow-left"></i></a>
+                                <div class="post-tags-detailed">
+                                    <a href="#" class="post-tag">JavaScript</a>
+                                    <a href="#" class="post-tag">أدوات التطوير</a>
+                                    <a href="#" class="post-tag">إنتاجية</a>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- مقال 2 -->
+                    <article class="blog-post-detailed fade-in">
+                        <div class="post-image-detailed">
+                            <img src="images/blog/post2.jpg" alt="أساسيات React">
+                            <div class="post-date-detailed">
+                                <span class="post-day">8</span>
+                                <span class="post-month">نوفمبر</span>
+                            </div>
+                        </div>
+                        <div class="post-content-detailed">
+                            <div class="post-meta-detailed">
+                                <span class="post-category-detailed"><i class="far fa-folder"></i> React</span>
+                                <span class="post-read-time-detailed"><i class="far fa-clock"></i> 8 دقائق قراءة</span>
+                                <span class="post-comments-detailed"><i class="far fa-comments"></i> 8 تعليقات</span>
+                            </div>
+                            <h2><a href="blog-single.html">دليل شامل لفهم hooks في React: من البداية إلى الإتقان</a></h2>
+                            <p>Hooks أحدثت ثورة في طريقة كتابة مكونات React. في هذا الدليل الشامل، سنغطي جميع أنواع hooks وكيفية استخدامها في مشاريع حقيقية. سنبدأ من useState البسيط وصولاً إلى hooks مخصصة مع أمثلة عملية.</p>
+                            <div class="post-footer-detailed">
+                                <a href="blog-single.html" class="read-more-detailed">قراءة المزيد <i class="fas fa-arrow-left"></i></a>
+                                <div class="post-tags-detailed">
+                                    <a href="#" class="post-tag">React</a>
+                                    <a href="#" class="post-tag">Hooks</a>
+                                    <a href="#" class="post-tag">JavaScript</a>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- مقال 3 -->
+                    <article class="blog-post-detailed fade-in">
+                        <div class="post-image-detailed">
+                            <img src="images/blog/post3.jpg" alt="أمن التطبيقات">
+                            <div class="post-date-detailed">
+                                <span class="post-day">1</span>
+                                <span class="post-month">نوفمبر</span>
+                            </div>
+                        </div>
+                        <div class="post-content-detailed">
+                            <div class="post-meta-detailed">
+                                <span class="post-category-detailed"><i class="far fa-folder"></i> الأمن السيبراني</span>
+                                <span class="post-read-time-detailed"><i class="far fa-clock"></i> 6 دقائق قراءة</span>
+                                <span class="post-comments-detailed"><i class="far fa-comments"></i> 15 تعليق</span>
+                            </div>
+                            <h2><a href="blog-single.html">أفضل ممارسات أمان تطبيقات الويب: دليل المطور الشامل</a></h2>
+                            <p>الأمن السيبراني أصبح ضرورة وليس رفاهية. في هذا المقال، سنستعرض أهم الثغرات الأمنية الشائعة في تطبيقات الويب وكيفية تجنبها. من هجمات XSS إلى CSRF، تعلم كيف تحمي تطبيقاتك من الاختراقات.</p>
+                            <div class="post-footer-detailed">
+                                <a href="blog-single.html" class="read-more-detailed">قراءة المزيد <i class="fas fa-arrow-left"></i></a>
+                                <div class="post-tags-detailed">
+                                    <a href="#" class="post-tag">أمن المعلومات</a>
+                                    <a href="#" class="post-tag">تطوير الويب</a>
+                                    <a href="#" class="post-tag">أفضل الممارسات</a>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- مقال 4 -->
+                    <article class="blog-post-detailed fade-in">
+                        <div class="post-image-detailed">
+                            <img src="images/blog/post4.jpg" alt="أداء التطبيقات">
+                            <div class="post-date-detailed">
+                                <span class="post-day">25</span>
+                                <span class="post-month">أكتوبر</span>
+                            </div>
+                        </div>
+                        <div class="post-content-detailed">
+                            <div class="post-meta-detailed">
+                                <span class="post-category-detailed"><i class="far fa-folder"></i> تحسين الأداء</span>
+                                <span class="post-read-time-detailed"><i class="far fa-clock"></i> 7 دقائق قراءة</span>
+                                <span class="post-comments-detailed"><i class="far fa-comments"></i> 10 تعليقات</span>
+                            </div>
+                            <h2><a href="blog-single.html">تحسين أداء تطبيقات React: تقنيات عملية لتحميل أسرع</a></h2>
+                            <p>أداء التطبيقات يؤثر بشكل مباشر على تجربة المستخدم وترتيبك في محركات البحث. اكتشف في هذا المقال تقنيات متقدمة لتحسين أداء تطبيقات React، من code splitting إلى lazy loading وتحسين الصور.</p>
+                            <div class="post-footer-detailed">
+                                <a href="blog-single.html" class="read-more-detailed">قراءة المزيد <i class="fas fa-arrow-left"></i></a>
+                                <div class="post-tags-detailed">
+                                    <a href="#" class="post-tag">React</a>
+                                    <a href="#" class="post-tag">الأداء</a>
+                                    <a href="#" class="post-tag">تحسين</a>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <aside class="blog-sidebar">
+                    <!-- مربع البحث -->
+                    <div class="sidebar-widget fade-in">
+                        <h3>البحث في المدونة</h3>
+                        <div class="search-box-detailed">
+                            <input type="text" placeholder="ابحث في المقالات...">
+                            <button><i class="fas fa-search"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- التصنيفات -->
+                    <div class="sidebar-widget fade-in">
+                        <h3>التصنيفات</h3>
+                        <ul class="categories-list-detailed">
+                            <li>
+                                <a href="#">
+                                    <span>تطوير الويب</span>
+                                    <span class="category-count">(12)</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span>React</span>
+                                    <span class="category-count">(8)</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span>JavaScript</span>
+                                    <span class="category-count">(15)</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span>UI/UX Design</span>
+                                    <span class="category-count">(6)</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span>أمن المعلومات</span>
+                                    <span class="category-count">(4)</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span>أداء التطبيقات</span>
+                                    <span class="category-count">(7)</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- أحدث المقالات -->
+                    <div class="sidebar-widget fade-in">
+                        <h3>أحدث المقالات</h3>
+                        <div class="recent-posts-detailed">
+                            <div class="recent-post-detailed">
+                                <div class="recent-post-image">
+                                    <img src="images/blog/post-small1.jpg" alt="مقدمة إلى TypeScript">
+                                </div>
+                                <div class="recent-post-content">
+                                    <h4><a href="#">مقدمة إلى TypeScript</a></h4>
+                                    <span>10 نوفمبر 2023</span>
+                                </div>
+                            </div>
+                            <div class="recent-post-detailed">
+                                <div class="recent-post-image">
+                                    <img src="images/blog/post-small2.jpg" alt="أفضل مكتبات CSS">
+                                </div>
+                                <div class="recent-post-content">
+                                    <h4><a href="#">أفضل مكتبات CSS</a></h4>
+                                    <span>3 نوفمبر 2023</span>
+                                </div>
+                            </div>
+                            <div class="recent-post-detailed">
+                                <div class="recent-post-image">
+                                    <img src="images/blog/post-small3.jpg" alt="تحسين SEO">
+                                </div>
+                                <div class="recent-post-content">
+                                    <h4><a href="#">تحسين SEO لتطبيقات React</a></h4>
+                                    <span>27 أكتوبر 2023</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- الوسوم -->
+                    <div class="sidebar-widget fade-in">
+                        <h3>الوسوم</h3>
+                        <div class="tags-cloud-detailed">
+                            <a href="#" class="tag-detailed">JavaScript</a>
+                            <a href="#" class="tag-detailed">React</a>
+                            <a href="#" class="tag-detailed">Node.js</a>
+                            <a href="#" class="tag-detailed">CSS</a>
+                            <a href="#" class="tag-detailed">UI/UX</a>
+                            <a href="#" class="tag-detailed">أداء</a>
+                            <a href="#" class="tag-detailed">أمن</a>
+                            <a href="#" class="tag-detailed">TypeScript</a>
+                            <a href="#" class="tag-detailed">Vue.js</a>
+                            <a href="#" class="tag-detailed">Python</a>
+                        </div>
+                    </div>
+
+                    <!-- النشرة البريدية -->
+                    <div class="sidebar-widget fade-in">
+                        <h3>النشرة البريدية</h3>
+                        <div class="newsletter-widget">
+                            <p>اشترك في النشرة البريدية للحصول على أحدث المقالات والتحديثات.</p>
+                            <form class="newsletter-form-widget">
+                                <input type="email" placeholder="بريدك الإلكتروني" required>
+                                <button type="submit">اشتراك</button>
+                            </form>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+
+            <!-- الترقيم -->
+            <div class="pagination-detailed">
+                <a href="#" class="page-number-detailed active">1</a>
+                <a href="#" class="page-number-detailed">2</a>
+                <a href="#" class="page-number-detailed">3</a>
+                <a href="#" class="page-number-detailed next-detailed">التالي <i class="fas fa-arrow-left"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <div class="footer-col">
+                        <div class="footer-logo">
+                            <a href="index.html" class="logo">
+                                <span class="logo-text">موقعي</span>
+                                <span class="logo-dot"></span>
+                            </a>
+                        </div>
+                        <p class="footer-desc">هذا الموقع هو البوابة الرقمية التي تعرض مهاراتي وخبراتي ومشاريعي في مجال تطوير الويب والتصميم.</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h3>روابط سريعة</h3>
+                        <ul class="footer-links">
+                            <li><a href="index.html">الرئيسية</a></li>
+                            <li><a href="about.html">من أنا</a></li>
+                            <li><a href="skills.html">مهاراتي</a></li>
+                            <li><a href="projects.html">مشاريعي</a></li>
+                            <li><a href="blog.html">المدونة</a></li>
+                            <li><a href="contact.html">اتصل بي</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h3>خدماتي</h3>
+                        <ul class="footer-links">
+                            <li><a href="#">تطوير الويب</a></li>
+                            <li><a href="#">تصميم UI/UX</a></li>
+                            <li><a href="#">تطبيقات الجوال</a></li>
+                            <li><a href="#">استشارات تقنية</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom">
+                    <div class="copyright">
+                        <p>جميع الحقوق محفوظة &copy; 2023 | تم التصميم والتطوير بواسطة [MOHAMED]</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/lang.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>

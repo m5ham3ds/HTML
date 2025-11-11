@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>من أنا | [MOHAMED]</title>
+    <meta name="description" content="تعرف على [MOHAMED] - مطور ويب محترف بخبرة 5+ سنوات في إنشاء تطبيقات ويب حديثة وتجارب مستخدم استثنائية.">
+    <meta name="keywords" content="سيرة ذاتية, خبرات, مشاريع, تطوير ويب, تصميم">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/colors.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- شريط التحميل -->
+    <div class="loading-bar" id="loadingBar"></div>
+
+    <!-- زر العودة للأعلى -->
+    <button class="scroll-to-top" id="scrollToTop" aria-label="العودة إلى الأعلى">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- الرأس المحسن -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo" aria-label="الصفحة الرئيسية">
+                <span class="logo-text">موقعي</span>
+                <span class="logo-dot"></span>
+            </a>
+            
+            <!-- شريط التقدم -->
+            <div class="nav-progress"></div>
+            
+            <!-- القائمة المحسنة -->
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">
+                            <i class="fas fa-home"></i>
+                            <span>الرئيسية</span>
+                            <span class="nav-indicator"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link active">
+                            <i class="fas fa-user"></i>
+                            <span>من أنا</span>
+                            <span class="nav-indicator"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="skills.html" class="nav-link">
+                            <i class="fas fa-code"></i>
+                            <span>مهاراتي</span>
+                            <span class="nav-indicator"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="projects.html" class="nav-link">
+                            <i class="fas fa-project-diagram"></i>
+                            <span>مشاريعي</span>
+                            <span class="nav-indicator"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="blog.html" class="nav-link">
+                            <i class="fas fa-blog"></i>
+                            <span>المدونة</span>
+                            <span class="nav-indicator"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">
+                            <i class="fas fa-envelope"></i>
+                            <span>اتصل بي</span>
+                            <span class="nav-indicator"></span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع الداكن">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="language-switcher">
+                    <button class="lang-btn" id="langToggle" aria-label="تبديل اللغة">
+                        <span class="lang-flag">🇸🇦</span>
+                        <span class="lang-text">العربية</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="lang-dropdown">
+                        <button class="lang-option" data-lang="ar" aria-label="اللغة العربية">
+                            <span class="lang-flag">🇸🇦</span>
+                            <span>العربية</span>
+                        </button>
+                        <button class="lang-option" data-lang="en" aria-label="English Language">
+                            <span class="lang-flag">🇺🇸</span>
+                            <span>English</span>
+                        </button>
+                    </div>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenu" aria-label="قائمة الجوال">
+                    <div class="menu-bar"></div>
+                    <div class="menu-bar"></div>
+                    <div class="menu-bar"></div>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- طبقة التعتيم للقائمة المتنقلة -->
+    <div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
+
+    <!-- قسم الهيرو للصفحة الداخلية -->
+    <section class="page-hero">
+        <div class="container">
+            <h1 class="fade-in-up">من أنا</h1>
+            <p class="fade-in-up">تعرف على رحلتي وخبراتي</p>
+        </div>
+        <!-- أشكال الخلفية -->
+        <div class="shape-blob"></div>
+        <div class="shape-blob"></div>
+    </section>
+
+    <!-- محتوى الصفحة -->
+    <section class="page-content">
+        <div class="container">
+            <div class="about-detailed">
+                <div class="about-text-full">
+                    <h2 class="fade-in-up">سيرتي الذاتية</h2>
+                    <p class="fade-in-up">أنا مطور ويب شغوف بالتكنولوجيا والبرمجة. بدأت رحلتي في عالم البرمجة منذ أكثر من 5 سنوات، وتخصصت في تطوير تطبيقات الويب الحديثة باستخدام أحدث التقنيات.</p>
+                    
+                    <p class="fade-in-up">أؤمن بالتعلم المستمر وأتابع آخر التطورات في عالم التكنولوجيا لأقدم دائماً أفضل الحلول التقنية. هدفي هو تحويل الأفكار الإبداعية إلى تطبيقات ويب مذهلة تلبي احتياجات المستخدمين وتتجاوز توقعاتهم.</p>
+
+                    <h3 class="fade-in-up">خبراتي المهنية</h3>
+                    <div class="timeline">
+                        <div class="timeline-item fade-in-up">
+                            <div class="timeline-date">2020 - الآن</div>
+                            <div class="timeline-content">
+                                <h4>مطور ويب مستقل</h4>
+                                <p>عملت على تطوير العديد من المشاريع للعملاء حول العالم، مع التركيز على تقديم حلول تقنية مبتكرة تلبي احتياجات العملاء. تخصصت في:</p>
+                                <ul>
+                                    <li>تطوير تطبيقات ويب متكاملة</li>
+                                    <li>تصميم واجهات مستخدم جذابة</li>
+                                    <li>تحسين أداء التطبيقات</li>
+                                    <li>تطوير حلول التجارة الإلكترونية</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item fade-in-up">
+                            <div class="timeline-date">2018 - 2020</div>
+                            <div class="timeline-content">
+                                <h4>مطور ويب في شركة تقنية</h4>
+                                <p>عملت ضمن فريق تطوير لإنشاء تطبيقات ويب معقدة للشركات الناشئة والكبيرة. خلال هذه الفترة:</p>
+                                <ul>
+                                    <li>طورت 15+ مشروعاً ناجحاً</li>
+                                    <li>عملت مع فرق متعددة التخصصات</li>
+                                    <li>شاركت في تصميم معماري للتطبيقات</li>
+                                    <li>قمت بتدريب المطورين الجدد</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item fade-in-up">
+                            <div class="timeline-date">2016 - 2018</div>
+                            <div class="timeline-content">
+                                <h4>متدرب تطوير ويب</h4>
+                                <p>بداية رحلتي في مجال تطوير الويب من خلال التدريب والعمل على مشاريع شخصية. خلال هذه المرحلة:</p>
+                                <ul>
+                                    <li>تعلمت أساسيات تطوير الويب</li>
+                                    <li>أنشأت أول مشاريعي الشخصية</li>
+                                    <li>شاركت في مسابقات البرمجة</li>
+                                    <li>حصلت على شهادات متخصصة</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <h3 class="fade-in-up">شهاداتي التعليمية</h3>
+                    <div class="education">
+                        <div class="education-item fade-in-up">
+                            <h4>بكالوريوس في علوم الحاسوب</h4>
+                            <p class="institution">جامعة التقنية | 2012 - 2016</p>
+                            <p>تخرجت بامتياز مع مرتبة الشرف، تخصصت في هندسة البرمجيات وتطوير الويب. خلال دراستي، قمت بـ:</p>
+                            <ul>
+                                <li>المشاركة في مشاريع بحثية في مجال الذكاء الاصطناعي</li>
+                                <li>تطوير نظام إدارة للمكتبة الجامعية</li>
+                                <li>الحصول على منحة التميز الأكاديمي</li>
+                            </ul>
+                        </div>
+                        <div class="education-item fade-in-up">
+                            <h4>دبلوم في تطوير الويب المتقدم</h4>
+                            <p class="institution">أكاديمية التطوير | 2017</p>
+                            <p>برنامج مكثف لمدة 6 أشهر ركز على التقنيات الحديثة في تطوير الويب:</p>
+                            <ul>
+                                <li>تطوير تطبيقات JavaScript الحديثة</li>
+                                <li>أمن تطبيقات الويب</li>
+                                <li>تحسين أداء التطبيقات</li>
+                                <li>التطوير باستخدام منهجية Agile</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <h3 class="fade-in-up">الإنجازات والجوائز</h3>
+                    <div class="achievements-grid fade-in-up">
+                        <div class="achievement-card">
+                            <div class="achievement-icon">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <h4>أفضل مشروع تخرج</h4>
+                            <p>2016 - جامعة التقنية</p>
+                        </div>
+                        <div class="achievement-card">
+                            <div class="achievement-icon">
+                                <i class="fas fa-award"></i>
+                            </div>
+                            <h4>مطور الشهر</h4>
+                            <p>2019 - شركة التقنية</p>
+                        </div>
+                        <div class="achievement-card">
+                            <div class="achievement-icon">
+                                <i class="fas fa-medal"></i>
+                            </div>
+                            <h4>جائزة الابتكار</h4>
+                            <p>2021 - مسابقة التطوير</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-sidebar">
+                    <div class="sidebar-card fade-in-up">
+                        <h3>معلومات شخصية</h3>
+                        <ul class="personal-info">
+                            <li>
+                                <strong>الاسم الكامل:</strong>
+                                <span>[MOHAMED]</span>
+                            </li>
+                            <li>
+                                <strong>العمر:</strong>
+                                <span>28 سنة</span>
+                            </li>
+                            <li>
+                                <strong>الجنسية:</strong>
+                                <span>[جنسيتك]</span>
+                            </li>
+                            <li>
+                                <strong>البلد:</strong>
+                                <span>[بلدك]</span>
+                            </li>
+                            <li>
+                                <strong>اللغة:</strong>
+                                <span>العربية، الإنجليزية</span>
+                            </li>
+                            <li>
+                                <strong>الحالة:</strong>
+                                <span class="status-available">متاح للمشاريع الجديدة</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="sidebar-card fade-in-up">
+                        <h3>اهتماماتي</h3>
+                        <div class="interests">
+                            <span class="interest-tag"><span>التكنولوجيا</span></span>
+                            <span class="interest-tag"><span>البرمجة</span></span>
+                            <span class="interest-tag"><span>التصميم</span></span>
+                            <span class="interest-tag"><span>القراءة</span></span>
+                            <span class="interest-tag"><span>السفر</span></span>
+                            <span class="interest-tag"><span>اللياقة البدنية</span></span>
+                            <span class="interest-tag"><span>التصوير</span></span>
+                            <span class="interest-tag"><span>الموسيقى</span></span>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-card fade-in-up">
+                        <h3>التخصصات</h3>
+                        <div class="specializations">
+                            <div class="specialization-item">
+                                <i class="fas fa-laptop-code"></i>
+                                <span>تطوير الويب</span>
+                            </div>
+                            <div class="specialization-item">
+                                <i class="fas fa-mobile-alt"></i>
+                                <span>التطبيقات</span>
+                            </div>
+                            <div class="specialization-item">
+                                <i class="fas fa-palette"></i>
+                                <span>تصميم UI/UX</span>
+                            </div>
+                            <div class="specialization-item">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span>التجارة الإلكترونية</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-card fade-in-up">
+                        <h3>تحميل السيرة الذاتية</h3>
+                        <div class="cv-download">
+                            <p>يمكنك تحميل سيرتي الذاتية الكاملة للاطلاع على المزيد من التفاصيل.</p>
+                            <a href="assets/docs/cv.pdf" class="btn btn-primary btn-block" download>
+                                <i class="fas fa-download"></i>
+                                تحميل السيرة الذاتية
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الإحصائيات الشخصية -->
+    <section class="personal-stats">
+        <div class="container">
+            <div class="section-title">
+                <h2>إحصائيات شخصية</h2>
+                <p>أرقام تعكس خبرتي وتقدمي في المجال</p>
+            </div>
+            <div class="stats-grid-detailed">
+                <div class="stat-item-detailed fade-in-up">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">مشروع مكتمل</div>
+                </div>
+                <div class="stat-item-detailed fade-in-up">
+                    <div class="stat-number">35+</div>
+                    <div class="stat-label">عميل راضٍ</div>
+                </div>
+                <div class="stat-item-detailed fade-in-up">
+                    <div class="stat-number">5+</div>
+                    <div class="stat-label">سنوات خبرة</div>
+                </div>
+                <div class="stat-item-detailed fade-in-up">
+                    <div class="stat-number">15+</div>
+                    <div class="stat-label">تقنية متقنة</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر المحسن -->
+    <footer class="footer">
+        <div class="footer-bg-shapes">
+            <div class="footer-shape footer-shape-1"></div>
+            <div class="footer-shape footer-shape-2"></div>
+            <div class="footer-shape footer-shape-3"></div>
+        </div>
+        
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <div class="footer-col">
+                        <div class="footer-logo">
+                            <a href="index.html" class="logo">
+                                <span class="logo-text">موقعي</span>
+                                <span class="logo-dot"></span>
+                            </a>
+                        </div>
+                        <p class="footer-desc">هذا الموقع هو البوابة الرقمية التي تعرض مهاراتي وخبراتي ومشاريعي في مجال تطوير الويب والتصميم.</p>
+                        <div class="social-links-footer">
+                            <a href="#" class="social-link-footer" aria-label="Facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="social-link-footer" aria-label="Twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="social-link-footer" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="social-link-footer" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h3>روابط سريعة</h3>
+                        <ul class="footer-links">
+                            <li><a href="index.html">الرئيسية</a></li>
+                            <li><a href="about.html">من أنا</a></li>
+                            <li><a href="skills.html">مهاراتي</a></li>
+                            <li><a href="projects.html">مشاريعي</a></li>
+                            <li><a href="blog.html">المدونة</a></li>
+                            <li><a href="contact.html">اتصل بي</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h3>خدماتي</h3>
+                        <ul class="footer-links">
+                            <li><a href="#">تطوير الويب</a></li>
+                            <li><a href="#">تصميم UI/UX</a></li>
+                            <li><a href="#">تطبيقات الجوال</a></li>
+                            <li><a href="#">استشارات تقنية</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h3>معلومات الاتصال</h3>
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <span>example@example.com</span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <span>+1234567890</span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>المدينة، الدولة</span>
+                            </div>
+                        </div>
+                        <div class="newsletter">
+                            <h4>النشرة البريدية</h4>
+                            <p>اشترك للحصول على آخر التحديثات</p>
+                            <form class="newsletter-form">
+                                <input type="email" placeholder="بريدك الإلكتروني" required aria-label="البريد الإلكتروني">
+                                <button type="submit">اشتراك</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom">
+                    <div class="copyright">
+                        <p>جميع الحقوق محفوظة &copy; 2023 | تم التصميم والتطوير بواسطة [MOHAMED]</p>
+                    </div>
+                    <div class="footer-links-bottom">
+                        <a href="#">سياسة الخصوصية</a>
+                        <a href="#">الشروط والأحكام</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/lang.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/scroll-effects.js"></script>
+</body>
+</html>
